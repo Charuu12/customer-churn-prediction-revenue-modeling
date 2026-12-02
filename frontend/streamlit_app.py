@@ -4,7 +4,7 @@ import os
 
 API_URL = os.getenv(
     "API_URL",
-    "http://127.0.0.1:8000/predict"
+    "https://customer-churn-api-c6y7.onrender.com/predict"
 )
 
 st.set_page_config(
