@@ -1,9 +1,16 @@
+# Frontend
+streamlit==1.65.0
+
+# Backend
 fastapi
 uvicorn
-streamlit
 pydantic
-joblib
-scikit-learn
-pandas
-numpy
+
+# Machine Learning
+scikit-learn==1.7.2
+joblib==1.6.0
+pandas==2.3.3
+numpy==2.2.6
+
+# Utilities
 requests
