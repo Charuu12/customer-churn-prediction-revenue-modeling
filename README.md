@@ -38,4 +38,3 @@ This project develops a churn prediction system using machine learning models an
 
 ## Future Improvements
 - LLM-based AI retention strategy generator
-- Streamlit dashboard for interactive business insights
