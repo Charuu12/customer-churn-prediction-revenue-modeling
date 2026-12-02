@@ -4,7 +4,7 @@ This project builds an end-to-end machine learning pipeline to predict customer 
 
 ## Live Demo
 
-**[Try the Customer Churn Dashboard](https://customer-churn-analytics-2026.streamlit.app/)**
+**[Try the Customer Churn Inteligence App](https://customer-churn-analytics-2026.streamlit.app/)**
 
 ## Problem
 Customer churn leads to significant revenue loss for subscription-based businesses. Identifying high-risk customers early allows companies to design targeted retention strategies.
