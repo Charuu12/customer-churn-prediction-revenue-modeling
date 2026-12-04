@@ -21,14 +21,27 @@ This project develops a churn prediction system using machine learning models an
 - Revenue at risk estimation
 - Retention campaign simulation with discount cost and net gain analysis
 
+
 ## Tech Stack
+
+**Machine Learning & Data Science**
 - Python
 - Pandas, NumPy
 - Scikit-learn
-- XGBoost
-- LightGBM
+- XGBoost, LightGBM
 - SHAP
 - Matplotlib
+
+**Backend**
+- FastAPI
+- REST APIs
+
+**Frontend**
+- Streamlit
+
+**Deployment**
+- Deployed FastAPI backend
+- Streamlit frontend integrated with the backend API
 
 ## Results
 - Best Model: XgBoost
